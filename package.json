@@ -23,7 +23,7 @@
     "axios": "^1.4.0",
     "axios-retry": "^3.4.0",
     "next": "^13.2.4",
-    "next-auth": "^4.21.0",
+    "next-auth": "^4.24.15",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-hook-form": "^7.43.9",
